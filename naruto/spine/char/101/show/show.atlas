@@ -1,0 +1,48 @@
+
+show.webp
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1-大筒木桃式（头上披挂需要半透明）/10000
+  rotate: false
+  xy: 437, 502
+  size: 214, 497
+  orig: 564, 564
+  offset: 161, 18
+  index: -1
+1-大筒木桃式（头上披挂需要半透明）/10001
+  rotate: false
+  xy: 2, 2
+  size: 215, 497
+  orig: 564, 564
+  offset: 160, 18
+  index: -1
+1-大筒木桃式（头上披挂需要半透明）/10002
+  rotate: false
+  xy: 2, 501
+  size: 216, 498
+  orig: 564, 564
+  offset: 159, 18
+  index: -1
+1-大筒木桃式（头上披挂需要半透明）/10003
+  rotate: false
+  xy: 220, 502
+  size: 215, 497
+  orig: 564, 564
+  offset: 160, 18
+  index: -1
+1-大筒木桃式（头上披挂需要半透明）/10004
+  rotate: false
+  xy: 653, 502
+  size: 214, 497
+  orig: 564, 564
+  offset: 161, 18
+  index: -1
+1-大筒木桃式（头上披挂需要半透明）/10005
+  rotate: false
+  xy: 219, 2
+  size: 213, 497
+  orig: 564, 564
+  offset: 162, 18
+  index: -1

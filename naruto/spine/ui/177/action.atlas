@@ -1,0 +1,136 @@
+
+action.webp
+size: 1890,1762
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+show/1/0_00000
+  rotate: true
+  xy: 2, 596
+  size: 582, 942
+  orig: 1434, 1434
+  offset: 360, 112
+  index: -1
+show/1/0_00001
+  rotate: true
+  xy: 2, 1180
+  size: 580, 942
+  orig: 1434, 1434
+  offset: 360, 112
+  index: -1
+show/1/0_00002
+  rotate: true
+  xy: 946, 1180
+  size: 580, 942
+  orig: 1434, 1434
+  offset: 362, 112
+  index: -1
+show/1/0_00003
+  rotate: true
+  xy: 946, 592
+  size: 586, 942
+  orig: 1434, 1434
+  offset: 362, 112
+  index: -1
+show/1/0_00004
+  rotate: true
+  xy: 2, 8
+  size: 586, 942
+  orig: 1434, 1434
+  offset: 362, 112
+  index: -1
+show/1/0_00005
+  rotate: true
+  xy: 946, 2
+  size: 588, 942
+  orig: 1434, 1434
+  offset: 360, 112
+  index: -1
+
+action2.webp
+size: 1772,1972
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+show/2/0_00001
+  rotate: false
+  xy: 890, 772
+  size: 880, 1198
+  orig: 1434, 1434
+  offset: 266, 112
+  index: -1
+show/2/0_00002
+  rotate: false
+  xy: 2, 772
+  size: 886, 1198
+  orig: 1434, 1434
+  offset: 266, 110
+  index: -1
+show/2/0_00009
+  rotate: true
+  xy: 2, 2
+  size: 768, 1167
+  orig: 1434, 1434
+  offset: 320, 115
+  index: -1
+
+action3.webp
+size: 2020,1994
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+show/2/0_00000
+  rotate: false
+  xy: 2, 799
+  size: 854, 1193
+  orig: 1434, 1434
+  offset: 294, 115
+  index: -1
+show/2/0_00004
+  rotate: false
+  xy: 1114, 2
+  size: 904, 1087
+  orig: 1434, 1434
+  offset: 285, 114
+  index: -1
+show/2/0_00005
+  rotate: true
+  xy: 858, 1091
+  size: 901, 1104
+  orig: 1434, 1434
+  offset: 281, 108
+  index: -1
+show/2/0_00006
+  rotate: true
+  xy: 2, 5
+  size: 792, 1110
+  orig: 1434, 1434
+  offset: 392, 110
+  index: -1
+
+action4.webp
+size: 2021,1471
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+show/2/0_00003
+  rotate: false
+  xy: 2, 397
+  size: 877, 1072
+  orig: 1434, 1434
+  offset: 292, 114
+  index: -1
+show/2/0_00007
+  rotate: true
+  xy: 881, 2
+  size: 728, 1138
+  orig: 1434, 1434
+  offset: 374, 116
+  index: -1
+show/2/0_00008
+  rotate: true
+  xy: 881, 732
+  size: 737, 1135
+  orig: 1434, 1434
+  offset: 356, 119
+  index: -1

@@ -1,0 +1,132 @@
+
+action2.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+action2/1
+  rotate: false
+  xy: 1762, 1801
+  size: 271, 231
+  orig: 456, 417
+  offset: 101, 10
+  index: -1
+action2/10
+  rotate: false
+  xy: 901, 1265
+  size: 447, 368
+  orig: 456, 417
+  offset: 1, 10
+  index: -1
+action2/11
+  rotate: false
+  xy: 1195, 881
+  size: 434, 382
+  orig: 456, 417
+  offset: 8, 10
+  index: -1
+action2/12
+  rotate: false
+  xy: 452, 1635
+  size: 438, 397
+  orig: 456, 417
+  offset: 8, 11
+  index: -1
+action2/13
+  rotate: false
+  xy: 2, 1631
+  size: 448, 401
+  orig: 456, 417
+  offset: 8, 10
+  index: -1
+action2/14
+  rotate: false
+  xy: 2, 1230
+  size: 442, 399
+  orig: 456, 417
+  offset: 8, 18
+  index: -1
+action2/15
+  rotate: false
+  xy: 892, 1635
+  size: 433, 397
+  orig: 456, 417
+  offset: 8, 20
+  index: -1
+action2/16
+  rotate: false
+  xy: 1327, 1635
+  size: 433, 397
+  orig: 456, 417
+  offset: 8, 20
+  index: -1
+action2/17
+  rotate: false
+  xy: 760, 867
+  size: 433, 396
+  orig: 456, 417
+  offset: 8, 20
+  index: -1
+action2/18
+  rotate: false
+  xy: 760, 476
+  size: 433, 389
+  orig: 456, 417
+  offset: 8, 20
+  index: -1
+action2/2
+  rotate: false
+  xy: 2, 2
+  size: 355, 321
+  orig: 456, 417
+  offset: 50, 0
+  index: -1
+action2/3
+  rotate: false
+  xy: 1195, 518
+  size: 441, 361
+  orig: 456, 417
+  offset: 3, 10
+  index: -1
+action2/4
+  rotate: true
+  xy: 383, 331
+  size: 446, 375
+  orig: 456, 417
+  offset: 0, 10
+  index: -1
+action2/5
+  rotate: true
+  xy: 2, 325
+  size: 450, 379
+  orig: 456, 417
+  offset: 0, 10
+  index: -1
+action2/6
+  rotate: true
+  xy: 2, 777
+  size: 451, 379
+  orig: 456, 417
+  offset: 1, 10
+  index: -1
+action2/7
+  rotate: true
+  xy: 383, 779
+  size: 449, 375
+  orig: 456, 417
+  offset: 1, 10
+  index: -1
+action2/8
+  rotate: false
+  xy: 452, 1265
+  size: 447, 368
+  orig: 456, 417
+  offset: 4, 10
+  index: -1
+action2/9
+  rotate: false
+  xy: 1350, 1265
+  size: 443, 368
+  orig: 456, 417
+  offset: 8, 10
+  index: -1
